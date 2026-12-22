@@ -1,8 +1,10 @@
-from document_demo import document_demo
+from csv_loader import CSVLoader
 
 
 def main():
-    document_demo()
+    employees = CSVLoader("employees.csv")
+    docs = employees.load()
+    print("Loaded Documents:", docs)
 
 
 if __name__ == "__main__":
