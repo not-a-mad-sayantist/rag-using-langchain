@@ -1,4 +1,4 @@
-from csv_loader import CSVLoader
+from loaders.csv_loader import CSVLoader
 
 
 def main():
