@@ -5,5 +5,22 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
+    "docling-ibm-models>=4.0.6",
+    "docling-slim[format-pdf-docling]>=2.159.1",
+    "ijson>=3.6.0",
     "langchain-core>=1.9.6",
+    "langchain-docling>=3.0.0",
+    "ocrmac>=1.0.1",
+    "opencv-python-headless>=5.1.0.95",
+    "torch>=2.16.0",
+    "torchvision>=0.29.2",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
